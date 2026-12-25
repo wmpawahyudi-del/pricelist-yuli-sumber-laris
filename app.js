@@ -370,30 +370,32 @@ function renderGridCards(groups, container) {
           <span class="card-sku-count">${group.skus.length} varian</span>
         </div>
 
-        ${variants.length > 0 ? `
-          <div class="selector-block">
-            <span class="selector-label">Varian / Kapasitas</span>
-            <div class="pill-list">
-              ${variants.map(v => `
-                <button type="button" class="variant-pill ${v === selectedSku.varian ? 'active' : ''}" data-varian="${escapeHtml(v)}">
-                  ${escapeHtml(v)}
-                </button>
-              `).join('')}
-            </div>
-          </div>
-        ` : ''}
+        ${(variants.length > 0 || colors.length > 0) ? `
+          <div class="card-selectors-grid">
+            ${variants.length > 0 ? `
+              <div class="selector-block">
+                <label class="selector-label" for="var-${escapeHtml(selectedSku.id)}">Varian / Kapasitas</label>
+                <select id="var-${escapeHtml(selectedSku.id)}" class="card-select" data-varian-select>
+                  ${variants.map(v => `
+                    <option value="${escapeHtml(v)}" ${v === selectedSku.varian ? 'selected' : ''}>${escapeHtml(v)}</option>
+                  `).join('')}
+                </select>
+              </div>
+            ` : ''}
 
-        ${colors.length > 0 ? `
-          <div class="selector-block">
-            <span class="selector-label">Warna</span>
-            <div class="pill-list">
-              ${colors.map(c => `
-                <button type="button" class="variant-pill ${c === selectedSku.warna ? 'active' : ''}" data-warna="${escapeHtml(c)}">
-                  <span class="color-dot" style="background: ${getColorHex(c)};"></span>
-                  <span>${escapeHtml(c)}</span>
-                </button>
-              `).join('')}
-            </div>
+            ${colors.length > 0 ? `
+              <div class="selector-block">
+                <label class="selector-label" for="col-${escapeHtml(selectedSku.id)}">Warna</label>
+                <div class="card-select-color-wrap">
+                  <span class="color-dot" style="background: ${getColorHex(selectedSku.warna)};"></span>
+                  <select id="col-${escapeHtml(selectedSku.id)}" class="card-select" data-warna-select>
+                    ${colors.map(c => `
+                      <option value="${escapeHtml(c)}" ${c === selectedSku.warna ? 'selected' : ''}>${escapeHtml(c)}</option>
+                    `).join('')}
+                  </select>
+                </div>
+              </div>
+            ` : ''}
           </div>
         ` : ''}
 
@@ -407,26 +409,28 @@ function renderGridCards(groups, container) {
         </div>
       `;
 
-      card.querySelectorAll('[data-varian]').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const targetVar = btn.dataset.varian;
+      const varSelect = card.querySelector('[data-varian-select]');
+      if (varSelect) {
+        varSelect.addEventListener('change', (e) => {
+          const targetVar = e.target.value;
           const matchSameColor = group.skus.find(s => s.varian === targetVar && s.warna === selectedSku.warna);
           const nextSku = matchSameColor || group.skus.find(s => s.varian === targetVar) || group.skus[0];
           state.selectedSkuByGroup[group.key] = nextSku.id;
           updateCardContent();
         });
-      });
+      }
 
-      card.querySelectorAll('[data-warna]').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const targetColor = btn.dataset.warna;
+      const colSelect = card.querySelector('[data-warna-select]');
+      if (colSelect) {
+        colSelect.addEventListener('change', (e) => {
+          const targetColor = e.target.value;
           const nextSku = group.skus.find(s =>
             (selectedSku.varian ? s.varian === selectedSku.varian : true) && s.warna === targetColor
           ) || group.skus[0];
           state.selectedSkuByGroup[group.key] = nextSku.id;
           updateCardContent();
         });
-      });
+      }
 
       card.querySelector('.btn-copy').addEventListener('click', () => copyProductInfo(selectedSku));
     };

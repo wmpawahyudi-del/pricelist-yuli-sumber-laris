@@ -62,14 +62,13 @@
   </header>
 
   <main class="container main-content">
-    <!-- Category Tabs -->
-    <section class="category-bar" aria-label="Filter kategori produk">
-      <div class="category-scroll" id="category-tabs"></div>
-    </section>
-
-    <!-- Secondary Filters & Sort -->
-    <section class="toolbar" aria-label="Filter tambahan dan pengurutan">
+    <!-- Filters & Sort Toolbar -->
+    <section class="toolbar" aria-label="Filter dan pengurutan produk">
       <div class="filter-chips">
+        <select id="filter-category" class="filter-select" aria-label="Filter brand atau kategori produk">
+          <option value="ALL">Semua Brand / Kategori</option>
+        </select>
+
         <select id="filter-price" class="filter-select" aria-label="Filter rentang harga">
           <option value="ALL">Semua Harga</option>
           <option value="UNDER_3M">&lt; Rp 3 Juta</option>

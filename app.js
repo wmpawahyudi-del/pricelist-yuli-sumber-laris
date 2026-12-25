@@ -272,28 +272,17 @@ function renderCategoryTabs() {
     counts.set(item.kategori, (counts.get(item.kategori) || 0) + 1);
   }
 
-  const container = document.getElementById('category-tabs');
+  const selectEl = document.getElementById('filter-category');
+  if (!selectEl) return;
   const categories = ['ALL', ...Array.from(counts.keys())];
 
-  container.innerHTML = categories.map(cat => {
-    const label = cat === 'ALL' ? 'Semua' : cat;
+  selectEl.innerHTML = categories.map(cat => {
+    const label = cat === 'ALL' ? 'Semua Brand / Kategori' : cat;
     const count = cat === 'ALL' ? items.length : counts.get(cat);
-    const active = state.filters.category === cat ? 'active' : '';
-    return `
-      <button type="button" class="cat-pill ${active}" data-cat="${escapeHtml(cat)}">
-        <span>${escapeHtml(label)}</span>
-        <span class="cat-count">${count}</span>
-      </button>
-    `;
+    const selected = state.filters.category === cat ? 'selected' : '';
+    return `<option value="${escapeHtml(cat)}" ${selected}>${escapeHtml(label)} (${count})</option>`;
   }).join('');
-
-  container.querySelectorAll('.cat-pill').forEach(btn => {
-    btn.addEventListener('click', () => {
-      state.filters.category = btn.dataset.cat;
-      renderCatalog();
-      renderCategoryTabs();
-    });
-  });
+  selectEl.value = state.filters.category;
 }
 
 function renderCatalog() {
@@ -851,6 +840,11 @@ function bindEvents() {
     state.viewMode = 'table';
     document.getElementById('btn-view-table').classList.add('active');
     document.getElementById('btn-view-grid').classList.remove('active');
+    renderCatalog();
+  });
+
+  document.getElementById('filter-category').addEventListener('change', (e) => {
+    state.filters.category = e.target.value;
     renderCatalog();
   });
 

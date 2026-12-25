@@ -1,0 +1,3047 @@
+{
+  "meta": {
+    "storeName": "Yuli Sumber Laris",
+    "title": "Pricelist Produk Terbaru",
+    "updatedAt": "2026-12-25T03:46:52.617633+00:00",
+    "sourceFile": "pricelist_terbaru.xlsx",
+    "totalSku": 303,
+    "notes": [
+      "Ready New Stok",
+      "Promo Desember — Yuli Sumber Laris",
+      "Cicilan kartu kredit 0% Visa / Mastercard",
+      "Harga iPhone 18 Pro & 18 Pro Max sewaktu-waktu bisa berubah"
+    ]
+  },
+  "items": [
+    {
+      "id": "sku-1",
+      "kategori": "iPhone",
+      "model": "iPhone Duo",
+      "varian": "256 GB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 48000000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-2",
+      "kategori": "iPhone",
+      "model": "iPhone Duo",
+      "varian": "512 GB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 53500000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-3",
+      "kategori": "iPhone",
+      "model": "iPhone Duo",
+      "varian": "1 TB",
+      "warna": "Black",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 67500000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-4",
+      "kategori": "iPhone",
+      "model": "iPhone Duo",
+      "varian": "2 TB",
+      "warna": "Black",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 86000000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-5",
+      "kategori": "iPhone",
+      "model": "iPhone 18 Pro",
+      "varian": "256 GB",
+      "warna": "Burgundy",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 27000000,
+      "keterangan": "Harga sewaktu-waktu bisa berubah"
+    },
+    {
+      "id": "sku-6",
+      "kategori": "iPhone",
+      "model": "iPhone 18 Pro",
+      "varian": "256 GB",
+      "warna": "Glacier",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 27000000,
+      "keterangan": "Harga sewaktu-waktu bisa berubah"
+    },
+    {
+      "id": "sku-7",
+      "kategori": "iPhone",
+      "model": "iPhone 18 Pro",
+      "varian": "256 GB",
+      "warna": "Black & Silver",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 26700000,
+      "keterangan": "Harga sewaktu-waktu bisa berubah"
+    },
+    {
+      "id": "sku-8",
+      "kategori": "iPhone",
+      "model": "iPhone 18 Pro",
+      "varian": "512 GB",
+      "warna": "Burgundy",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 32500000,
+      "keterangan": "Harga sewaktu-waktu bisa berubah"
+    },
+    {
+      "id": "sku-9",
+      "kategori": "iPhone",
+      "model": "iPhone 18 Pro",
+      "varian": "512 GB",
+      "warna": "Glacier",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 32000000,
+      "keterangan": "Harga sewaktu-waktu bisa berubah"
+    },
+    {
+      "id": "sku-10",
+      "kategori": "iPhone",
+      "model": "iPhone 18 Pro",
+      "varian": "512 GB",
+      "warna": "Black & Silver",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 31700000,
+      "keterangan": "Harga sewaktu-waktu bisa berubah"
+    },
+    {
+      "id": "sku-11",
+      "kategori": "iPhone",
+      "model": "iPhone 18 Pro",
+      "varian": "1 TB",
+      "warna": "All Warna",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 43000000,
+      "keterangan": "Harga sewaktu-waktu bisa berubah"
+    },
+    {
+      "id": "sku-12",
+      "kategori": "iPhone",
+      "model": "iPhone 18 Pro",
+      "varian": "2 TB",
+      "warna": "All Warna",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 56000000,
+      "keterangan": "Harga sewaktu-waktu bisa berubah"
+    },
+    {
+      "id": "sku-13",
+      "kategori": "iPhone",
+      "model": "iPhone 18 Pro Max",
+      "varian": "256 GB",
+      "warna": "Burgundy",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 30500000,
+      "keterangan": "Gratis paket adaptor/aksesoris; harga sewaktu-waktu bisa berubah"
+    },
+    {
+      "id": "sku-14",
+      "kategori": "iPhone",
+      "model": "iPhone 18 Pro Max",
+      "varian": "256 GB",
+      "warna": "Glacier",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 30000000,
+      "keterangan": "Harga sewaktu-waktu bisa berubah"
+    },
+    {
+      "id": "sku-15",
+      "kategori": "iPhone",
+      "model": "iPhone 18 Pro Max",
+      "varian": "256 GB",
+      "warna": "Silver",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 29500000,
+      "keterangan": "Harga sewaktu-waktu bisa berubah"
+    },
+    {
+      "id": "sku-16",
+      "kategori": "iPhone",
+      "model": "iPhone 18 Pro Max",
+      "varian": "256 GB",
+      "warna": "Black",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 29500000,
+      "keterangan": "Harga sewaktu-waktu bisa berubah"
+    },
+    {
+      "id": "sku-17",
+      "kategori": "iPhone",
+      "model": "iPhone 18 Pro Max",
+      "varian": "512 GB",
+      "warna": "Burgundy",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 37000000,
+      "keterangan": "Harga sewaktu-waktu bisa berubah"
+    },
+    {
+      "id": "sku-18",
+      "kategori": "iPhone",
+      "model": "iPhone 18 Pro Max",
+      "varian": "512 GB",
+      "warna": "Glacier",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 35500000,
+      "keterangan": "Harga sewaktu-waktu bisa berubah"
+    },
+    {
+      "id": "sku-19",
+      "kategori": "iPhone",
+      "model": "iPhone 18 Pro Max",
+      "varian": "512 GB",
+      "warna": "Silver",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 34500000,
+      "keterangan": "Harga sewaktu-waktu bisa berubah"
+    },
+    {
+      "id": "sku-20",
+      "kategori": "iPhone",
+      "model": "iPhone 18 Pro Max",
+      "varian": "512 GB",
+      "warna": "Black",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 34500000,
+      "keterangan": "Harga sewaktu-waktu bisa berubah"
+    },
+    {
+      "id": "sku-21",
+      "kategori": "iPhone",
+      "model": "iPhone 18 Pro Max",
+      "varian": "1 TB",
+      "warna": "Burgundy",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 47000000,
+      "keterangan": "Harga sewaktu-waktu bisa berubah"
+    },
+    {
+      "id": "sku-22",
+      "kategori": "iPhone",
+      "model": "iPhone 18 Pro Max",
+      "varian": "1 TB",
+      "warna": "Glacier",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 46000000,
+      "keterangan": "Harga sewaktu-waktu bisa berubah"
+    },
+    {
+      "id": "sku-23",
+      "kategori": "iPhone",
+      "model": "iPhone 18 Pro Max",
+      "varian": "1 TB",
+      "warna": "Black & Silver",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 45000000,
+      "keterangan": "Harga sewaktu-waktu bisa berubah"
+    },
+    {
+      "id": "sku-24",
+      "kategori": "iPhone",
+      "model": "iPhone 18 Pro Max",
+      "varian": "2 TB",
+      "warna": "Burgundy",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 61000000,
+      "keterangan": "Harga sewaktu-waktu bisa berubah"
+    },
+    {
+      "id": "sku-25",
+      "kategori": "iPhone",
+      "model": "iPhone 18 Pro Max",
+      "varian": "2 TB",
+      "warna": "Glacier",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 59000000,
+      "keterangan": "Harga sewaktu-waktu bisa berubah"
+    },
+    {
+      "id": "sku-26",
+      "kategori": "iPhone",
+      "model": "iPhone 18 Pro Max",
+      "varian": "2 TB",
+      "warna": "Black & Silver",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 59000000,
+      "keterangan": "Harga sewaktu-waktu bisa berubah"
+    },
+    {
+      "id": "sku-27",
+      "kategori": "iPhone",
+      "model": "iPhone 17 Pro",
+      "varian": "256 GB",
+      "warna": "Orange & Blue",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 24000000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-28",
+      "kategori": "iPhone",
+      "model": "iPhone 17 Pro",
+      "varian": "256 GB",
+      "warna": "Silver",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 24750000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-29",
+      "kategori": "iPhone",
+      "model": "iPhone 17 Pro",
+      "varian": "512 GB",
+      "warna": "Orange & Blue",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 27500000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-30",
+      "kategori": "iPhone",
+      "model": "iPhone 17 Pro",
+      "varian": "512 GB",
+      "warna": "Silver",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 28000000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-31",
+      "kategori": "iPhone",
+      "model": "iPhone 17 Pro",
+      "varian": "1 TB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 31500000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-32",
+      "kategori": "iPhone",
+      "model": "iPhone 17 Pro Max",
+      "varian": "256 GB",
+      "warna": "Orange",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 25000000,
+      "keterangan": "Label Gratis pada poster"
+    },
+    {
+      "id": "sku-33",
+      "kategori": "iPhone",
+      "model": "iPhone 17 Pro Max",
+      "varian": "256 GB",
+      "warna": "Blue",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 25500000,
+      "keterangan": "Label Gratis pada poster"
+    },
+    {
+      "id": "sku-34",
+      "kategori": "iPhone",
+      "model": "iPhone 17 Pro Max",
+      "varian": "256 GB",
+      "warna": "Silver",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 27000000,
+      "keterangan": "Label Gratis pada poster"
+    },
+    {
+      "id": "sku-35",
+      "kategori": "iPhone",
+      "model": "iPhone 17 Pro Max",
+      "varian": "512 GB",
+      "warna": "Orange",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 29000000,
+      "keterangan": "Label Gratis pada poster"
+    },
+    {
+      "id": "sku-36",
+      "kategori": "iPhone",
+      "model": "iPhone 17 Pro Max",
+      "varian": "512 GB",
+      "warna": "Blue",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 29000000,
+      "keterangan": "Label Gratis pada poster"
+    },
+    {
+      "id": "sku-37",
+      "kategori": "iPhone",
+      "model": "iPhone 17 Pro Max",
+      "varian": "512 GB",
+      "warna": "Silver",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 29800000,
+      "keterangan": "Label Gratis pada poster"
+    },
+    {
+      "id": "sku-38",
+      "kategori": "iPhone",
+      "model": "iPhone 17 Pro Max",
+      "varian": "1 TB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 33500000,
+      "keterangan": "Label Gratis pada poster"
+    },
+    {
+      "id": "sku-39",
+      "kategori": "iPhone",
+      "model": "iPhone 17 Pro Max",
+      "varian": "2 TB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 42000000,
+      "keterangan": "Label Gratis pada poster"
+    },
+    {
+      "id": "sku-40",
+      "kategori": "iPhone",
+      "model": "iPhone Air",
+      "varian": "256 GB",
+      "warna": "Blue, Gold, Silver",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 16850000,
+      "keterangan": "Label Gratis pada poster"
+    },
+    {
+      "id": "sku-41",
+      "kategori": "iPhone",
+      "model": "iPhone Air",
+      "varian": "256 GB",
+      "warna": "Black",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 18000000,
+      "keterangan": "Label Gratis pada poster"
+    },
+    {
+      "id": "sku-42",
+      "kategori": "iPhone",
+      "model": "iPhone Air",
+      "varian": "512 GB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 21750000,
+      "keterangan": "Label Gratis pada poster"
+    },
+    {
+      "id": "sku-43",
+      "kategori": "iPhone",
+      "model": "iPhone Air",
+      "varian": "1 TB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 26000000,
+      "keterangan": "Label Gratis pada poster"
+    },
+    {
+      "id": "sku-44",
+      "kategori": "iPhone",
+      "model": "iPhone 17e",
+      "varian": "256 GB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 15800000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-45",
+      "kategori": "iPhone",
+      "model": "iPhone 17e",
+      "varian": "512 GB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 17800000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-46",
+      "kategori": "iPhone",
+      "model": "iPhone 17",
+      "varian": "256 GB",
+      "warna": "Black, Blue, White, Lavender",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 19200000,
+      "keterangan": "Label Gratis pada poster"
+    },
+    {
+      "id": "sku-47",
+      "kategori": "iPhone",
+      "model": "iPhone 17",
+      "varian": "256 GB",
+      "warna": "Sage",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 19500000,
+      "keterangan": "Label Gratis pada poster"
+    },
+    {
+      "id": "sku-48",
+      "kategori": "iPhone",
+      "model": "iPhone 17",
+      "varian": "512 GB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 24000000,
+      "keterangan": "Label Gratis pada poster"
+    },
+    {
+      "id": "sku-49",
+      "kategori": "iPhone",
+      "model": "iPhone 16 Pro",
+      "varian": "512 GB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 23500000,
+      "keterangan": "Label Gratis pada poster"
+    },
+    {
+      "id": "sku-50",
+      "kategori": "iPhone",
+      "model": "iPhone 16 Pro Max",
+      "varian": "512 GB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 24500000,
+      "keterangan": "Label Gratis pada poster"
+    },
+    {
+      "id": "sku-51",
+      "kategori": "iPhone",
+      "model": "iPhone 16e",
+      "varian": "128 GB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 10800000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-52",
+      "kategori": "iPhone",
+      "model": "iPhone 16",
+      "varian": "128 GB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 17700000,
+      "keterangan": "Label Gratis pada poster"
+    },
+    {
+      "id": "sku-53",
+      "kategori": "iPhone",
+      "model": "iPhone 16",
+      "varian": "256 GB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 18800000,
+      "keterangan": "Label Gratis pada poster"
+    },
+    {
+      "id": "sku-54",
+      "kategori": "iPhone",
+      "model": "iPhone 16",
+      "varian": "512 GB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 19500000,
+      "keterangan": "Label Gratis pada poster"
+    },
+    {
+      "id": "sku-55",
+      "kategori": "iPhone",
+      "model": "iPhone 16 Plus",
+      "varian": "128 GB",
+      "warna": "Black, White, Ultramarine, Teal",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 18300000,
+      "keterangan": "Label Gratis pada poster"
+    },
+    {
+      "id": "sku-56",
+      "kategori": "iPhone",
+      "model": "iPhone 16 Plus",
+      "varian": "128 GB",
+      "warna": "Pink",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 18800000,
+      "keterangan": "Label Gratis pada poster"
+    },
+    {
+      "id": "sku-57",
+      "kategori": "iPhone",
+      "model": "iPhone 16 Plus",
+      "varian": "256 GB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 18900000,
+      "keterangan": "Label Gratis pada poster"
+    },
+    {
+      "id": "sku-58",
+      "kategori": "iPhone",
+      "model": "iPhone 16 Plus",
+      "varian": "512 GB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 20000000,
+      "keterangan": "Label Gratis pada poster"
+    },
+    {
+      "id": "sku-59",
+      "kategori": "iPhone",
+      "model": "iPhone 15",
+      "varian": "128 GB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 14000000,
+      "keterangan": "Label Gratis pada poster"
+    },
+    {
+      "id": "sku-60",
+      "kategori": "iPhone",
+      "model": "iPhone 15",
+      "varian": "256 GB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 16400000,
+      "keterangan": "Label Gratis pada poster"
+    },
+    {
+      "id": "sku-61",
+      "kategori": "iPhone",
+      "model": "iPhone 14",
+      "varian": "128 GB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 13000000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-62",
+      "kategori": "iPhone",
+      "model": "iPhone 14",
+      "varian": "256 GB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 14100000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-63",
+      "kategori": "iPhone",
+      "model": "iPhone 14",
+      "varian": "512 GB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 14500000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-64",
+      "kategori": "iPhone",
+      "model": "iPhone 13",
+      "varian": "128 GB",
+      "warna": "Hitam",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 12500000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-65",
+      "kategori": "iPhone",
+      "model": "iPhone 13",
+      "varian": "128 GB",
+      "warna": "Putih",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 12750000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-66",
+      "kategori": "iPad",
+      "model": "iPad Mini 7",
+      "varian": "128 GB (WiFi Only)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 12850000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-67",
+      "kategori": "iPad",
+      "model": "iPad Mini 7",
+      "varian": "256 GB (WiFi Only)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 14550000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-68",
+      "kategori": "iPad",
+      "model": "iPad Mini 6",
+      "varian": "64 GB (WiFi Only)",
+      "warna": "",
+      "garansi": "Internasional Apple 1 Tahun",
+      "harga": 8000000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-69",
+      "kategori": "iPad",
+      "model": "iPad Mini 8",
+      "varian": "128 GB (WiFi Only)",
+      "warna": "",
+      "garansi": "Internasional Apple 1 Tahun",
+      "harga": 14750000,
+      "keterangan": "New Arrival"
+    },
+    {
+      "id": "sku-70",
+      "kategori": "iPad",
+      "model": "iPad Mini 8",
+      "varian": "256 GB (WiFi Only)",
+      "warna": "",
+      "garansi": "Internasional Apple 1 Tahun",
+      "harga": 16750000,
+      "keterangan": "New Arrival"
+    },
+    {
+      "id": "sku-71",
+      "kategori": "iPad",
+      "model": "iPad 10",
+      "varian": "64 GB (WiFi + Cell)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 8500000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-72",
+      "kategori": "iPad",
+      "model": "iPad 10",
+      "varian": "256 GB (WiFi)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 9000000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-73",
+      "kategori": "iPad",
+      "model": "iPad Gen 11 (A16)",
+      "varian": "128 GB (WiFi Only)",
+      "warna": "Blue, Yellow, Silver",
+      "garansi": "Internasional Apple 1 Tahun",
+      "harga": 8200000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-74",
+      "kategori": "iPad",
+      "model": "iPad Gen 11 (A16)",
+      "varian": "128 GB (WiFi Only)",
+      "warna": "Pink",
+      "garansi": "Internasional Apple 1 Tahun",
+      "harga": 8500000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-75",
+      "kategori": "iPad",
+      "model": "iPad Gen 11 (A16)",
+      "varian": "256 GB (WiFi Only)",
+      "warna": "Blue, Yellow, Silver",
+      "garansi": "Internasional Apple 1 Tahun",
+      "harga": 10200000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-76",
+      "kategori": "iPad",
+      "model": "iPad Gen 11 (A16)",
+      "varian": "256 GB (WiFi Only)",
+      "warna": "Pink",
+      "garansi": "Internasional Apple 1 Tahun",
+      "harga": 10750000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-77",
+      "kategori": "iPad",
+      "model": "iPad Gen 11 (A16)",
+      "varian": "128 GB (WiFi Only)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 9000000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-78",
+      "kategori": "iPad",
+      "model": "iPad Gen 11 (A16)",
+      "varian": "256 GB (WiFi Only)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 11000000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-79",
+      "kategori": "iPad",
+      "model": "iPad Gen 11 (A16)",
+      "varian": "128 GB (WiFi + Cell)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 12000000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-80",
+      "kategori": "iPad",
+      "model": "iPad Gen 11 (A16)",
+      "varian": "256 GB (WiFi + Cell)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 14500000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-81",
+      "kategori": "iPad",
+      "model": "iPad Air 5 (M1) 11\"",
+      "varian": "64 GB (WiFi Only)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 10000000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-82",
+      "kategori": "iPad",
+      "model": "iPad Air 6 (M2) 13\"",
+      "varian": "256 GB (WiFi Only)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 12500000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-83",
+      "kategori": "iPad",
+      "model": "iPad Air 7 (M3) 11\"",
+      "varian": "128 GB (WiFi)",
+      "warna": "",
+      "garansi": "Internasional Apple 1 Tahun",
+      "harga": 12500000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-84",
+      "kategori": "iPad",
+      "model": "iPad Air 7 (M3) 11\"",
+      "varian": "256 GB (WiFi)",
+      "warna": "",
+      "garansi": "Internasional Apple 1 Tahun",
+      "harga": 13500000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-85",
+      "kategori": "iPad",
+      "model": "iPad Air 7 (M3) 13\"",
+      "varian": "128 GB (WiFi Only)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 15000000,
+      "keterangan": "Ready Stok Only 1"
+    },
+    {
+      "id": "sku-86",
+      "kategori": "iPad",
+      "model": "iPad Air 7 (M3) 13\"",
+      "varian": "256 GB (WiFi Only)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 16000000,
+      "keterangan": "Ready Stok Only 1"
+    },
+    {
+      "id": "sku-87",
+      "kategori": "iPad",
+      "model": "iPad Air 8 (M4) 11\"",
+      "varian": "128 GB (WiFi Only)",
+      "warna": "",
+      "garansi": "Internasional Apple 1 Tahun",
+      "harga": 13800000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-88",
+      "kategori": "iPad",
+      "model": "iPad Air 8 (M4) 11\"",
+      "varian": "256 GB (WiFi Only)",
+      "warna": "",
+      "garansi": "Internasional Apple 1 Tahun",
+      "harga": 16000000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-89",
+      "kategori": "iPad",
+      "model": "iPad Air 8 (M4) 11\"",
+      "varian": "128 GB (WiFi Only)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 14750000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-90",
+      "kategori": "iPad",
+      "model": "iPad Air 8 (M4) 11\"",
+      "varian": "256 GB (WiFi Only)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 16500000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-91",
+      "kategori": "iPad",
+      "model": "iPad Air 8 (M4) 11\"",
+      "varian": "512 GB (WiFi Only)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 19750000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-92",
+      "kategori": "iPad",
+      "model": "iPad Air 8 (M4) 11\"",
+      "varian": "128 GB (WiFi + Cell)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 16750000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-93",
+      "kategori": "iPad",
+      "model": "iPad Air 8 (M4) 11\"",
+      "varian": "256 GB (WiFi + Cell)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 18750000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-94",
+      "kategori": "iPad",
+      "model": "iPad Air 8 (M4) 13\"",
+      "varian": "128 GB (WiFi Only)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 19350000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-95",
+      "kategori": "iPad",
+      "model": "iPad Air 8 (M4) 13\"",
+      "varian": "256 GB (WiFi Only)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 21400000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-96",
+      "kategori": "iPad",
+      "model": "iPad Air 8 (M4) 13\"",
+      "varian": "512 GB (WiFi Only)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 25000000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-97",
+      "kategori": "iPad",
+      "model": "iPad Air 8 (M4) 13\"",
+      "varian": "128 GB (WiFi + Cell)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 22350000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-98",
+      "kategori": "iPad",
+      "model": "iPad Air 8 (M4) 13\"",
+      "varian": "256 GB (WiFi + Cell)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 24250000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-99",
+      "kategori": "iPad",
+      "model": "iPad Air 8 (M4) 13\"",
+      "varian": "512 GB (WiFi + Cell)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 28050000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-100",
+      "kategori": "iPad",
+      "model": "iPad Pro M4 13\"",
+      "varian": "512 GB (WiFi + Cell)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 28500000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-101",
+      "kategori": "iPad",
+      "model": "iPad Pro M4 13\"",
+      "varian": "2 TB (WiFi)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 35500000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-102",
+      "kategori": "iPad",
+      "model": "iPad Pro M5 13\"",
+      "varian": "256 GB (WiFi Only)",
+      "warna": "",
+      "garansi": "Internasional Apple 1 Tahun",
+      "harga": 26250000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-103",
+      "kategori": "iPad",
+      "model": "iPad Pro M5 13\"",
+      "varian": "512 GB (WiFi Only)",
+      "warna": "",
+      "garansi": "Internasional Apple 1 Tahun",
+      "harga": 33500000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-104",
+      "kategori": "iPad",
+      "model": "iPad Pro M5 13\"",
+      "varian": "256 GB (WiFi)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 31550000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-105",
+      "kategori": "iPad",
+      "model": "iPad Pro M5 13\"",
+      "varian": "512 GB (WiFi)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 35350000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-106",
+      "kategori": "iPad",
+      "model": "iPad Pro M5 13\"",
+      "varian": "256 GB (WiFi + Cell)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 35350000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-107",
+      "kategori": "iPad",
+      "model": "iPad Pro M5 13\"",
+      "varian": "512 GB (WiFi + Cell)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 38700000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-108",
+      "kategori": "iPad",
+      "model": "iPad Pro M5 11\"",
+      "varian": "256 GB (WiFi Only)",
+      "warna": "",
+      "garansi": "Internasional Apple 1 Tahun",
+      "harga": 22100000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-109",
+      "kategori": "iPad",
+      "model": "iPad Pro M5 11\"",
+      "varian": "512 GB (WiFi Only)",
+      "warna": "",
+      "garansi": "Internasional Apple 1 Tahun",
+      "harga": 26100000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-110",
+      "kategori": "iPad",
+      "model": "iPad Pro M5 11\"",
+      "varian": "256 GB (WiFi Only)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 25400000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-111",
+      "kategori": "iPad",
+      "model": "iPad Pro M5 11\"",
+      "varian": "512 GB (WiFi Only)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 29200000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-112",
+      "kategori": "iPad",
+      "model": "iPad Pro M5 11\"",
+      "varian": "256 GB (WiFi + Cell)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 29200000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-113",
+      "kategori": "iPad",
+      "model": "iPad Pro M5 11\"",
+      "varian": "512 GB (WiFi + Cell)",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 33000000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-114",
+      "kategori": "MacBook",
+      "model": "MacBook Neo 13\"",
+      "varian": "256 GB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 12700000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-115",
+      "kategori": "MacBook",
+      "model": "MacBook Neo 13\"",
+      "varian": "512 GB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 14800000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-116",
+      "kategori": "MacBook",
+      "model": "MacBook Air M5 13.6\"",
+      "varian": "16/512 GB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 23750000,
+      "keterangan": "Gratis Office 1 Tahun"
+    },
+    {
+      "id": "sku-117",
+      "kategori": "MacBook",
+      "model": "MacBook Air M5 13.6\"",
+      "varian": "16/1 TB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 29750000,
+      "keterangan": "Gratis Office 1 Tahun"
+    },
+    {
+      "id": "sku-118",
+      "kategori": "MacBook",
+      "model": "MacBook Air M5 15\"",
+      "varian": "16/512 GB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 27500000,
+      "keterangan": "Gratis Office 1 Tahun"
+    },
+    {
+      "id": "sku-119",
+      "kategori": "MacBook",
+      "model": "MacBook Pro M4 14.2\"",
+      "varian": "16/512 GB",
+      "warna": "",
+      "garansi": "Internasional Apple 1 Tahun",
+      "harga": 24750000,
+      "keterangan": "Gratis Office 1 Tahun"
+    },
+    {
+      "id": "sku-120",
+      "kategori": "MacBook",
+      "model": "MacBook Pro M4 14.2\"",
+      "varian": "16/512 GB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 26500000,
+      "keterangan": "Gratis Office 1 Tahun"
+    },
+    {
+      "id": "sku-121",
+      "kategori": "MacBook",
+      "model": "MacBook Pro M5 14.2\"",
+      "varian": "16/512 GB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 27500000,
+      "keterangan": "Gratis Office 1 Tahun"
+    },
+    {
+      "id": "sku-122",
+      "kategori": "MacBook",
+      "model": "MacBook Pro M5 14.2\"",
+      "varian": "16/1 TB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 38500000,
+      "keterangan": "Gratis Office 1 Tahun"
+    },
+    {
+      "id": "sku-123",
+      "kategori": "MacBook",
+      "model": "MacBook Pro M5 14.2\"",
+      "varian": "24/1 TB",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 43000000,
+      "keterangan": "Gratis Office 1 Tahun"
+    },
+    {
+      "id": "sku-124",
+      "kategori": "Apple Watch",
+      "model": "Apple Watch S10",
+      "varian": "42 mm",
+      "warna": "",
+      "garansi": "Resmi Internasional Apple",
+      "harga": 5700000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-125",
+      "kategori": "Apple Watch",
+      "model": "Apple Watch S10",
+      "varian": "46 mm",
+      "warna": "",
+      "garansi": "Resmi Internasional Apple",
+      "harga": 6400000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-126",
+      "kategori": "Apple Watch",
+      "model": "Apple Watch S10",
+      "varian": "42 mm",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 6300000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-127",
+      "kategori": "Apple Watch",
+      "model": "Apple Watch S10",
+      "varian": "46 mm",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 6800000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-128",
+      "kategori": "Apple Watch",
+      "model": "Apple Watch S9",
+      "varian": "41 mm",
+      "warna": "",
+      "garansi": "Resmi Internasional Apple",
+      "harga": 6150000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-129",
+      "kategori": "Apple Watch",
+      "model": "Apple Watch S9",
+      "varian": "45 mm",
+      "warna": "",
+      "garansi": "Resmi Internasional Apple",
+      "harga": 6500000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-130",
+      "kategori": "Apple Watch",
+      "model": "Apple Watch S9",
+      "varian": "41 mm",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 7000000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-131",
+      "kategori": "Apple Watch",
+      "model": "Apple Watch S9",
+      "varian": "45 mm",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 7700000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-132",
+      "kategori": "Apple Watch",
+      "model": "Apple Watch S11",
+      "varian": "42 mm",
+      "warna": "",
+      "garansi": "Resmi Internasional Apple",
+      "harga": 6200000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-133",
+      "kategori": "Apple Watch",
+      "model": "Apple Watch S11",
+      "varian": "42 mm",
+      "warna": "",
+      "garansi": "Resmi Apple 1 Tahun",
+      "harga": 6400000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-134",
+      "kategori": "Apple Watch",
+      "model": "Apple Watch S11",
+      "varian": "46 mm",
+      "warna": "",
+      "garansi": "Resmi Apple 1 Tahun",
+      "harga": 6700000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-135",
+      "kategori": "Apple Watch",
+      "model": "iWatch S12",
+      "varian": "42 mm",
+      "warna": "Dark Bronze",
+      "garansi": "Internasional Apple 1 Tahun",
+      "harga": 8900000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-136",
+      "kategori": "Apple Watch",
+      "model": "Apple Watch SE Gen 2",
+      "varian": "40 mm",
+      "warna": "",
+      "garansi": "Resmi Internasional Apple",
+      "harga": 3850000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-137",
+      "kategori": "Apple Watch",
+      "model": "Apple Watch SE Gen 2",
+      "varian": "40 mm",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 4000000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-138",
+      "kategori": "Apple Watch",
+      "model": "Apple Watch SE Gen 2",
+      "varian": "44 mm",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 4400000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-139",
+      "kategori": "Apple Watch",
+      "model": "Apple Watch SE Gen 3",
+      "varian": "40 mm",
+      "warna": "",
+      "garansi": "Resmi Apple 1 Tahun",
+      "harga": 4300000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-140",
+      "kategori": "Apple Watch",
+      "model": "Apple Watch SE Gen 3",
+      "varian": "44 mm",
+      "warna": "",
+      "garansi": "Resmi Apple 1 Tahun",
+      "harga": 4800000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-141",
+      "kategori": "Apple Watch",
+      "model": "Apple Watch Ultra 2",
+      "varian": "49 mm",
+      "warna": "",
+      "garansi": "Internasional Apple 1 Tahun",
+      "harga": 11500000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-142",
+      "kategori": "Apple Watch",
+      "model": "Apple Watch Ultra 3",
+      "varian": "49 mm",
+      "warna": "",
+      "garansi": "Resmi Internasional Apple",
+      "harga": 13800000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-143",
+      "kategori": "Apple Watch",
+      "model": "Apple Watch Ultra 3",
+      "varian": "49 mm",
+      "warna": "",
+      "garansi": "Resmi Apple iBox 1 Tahun",
+      "harga": 14500000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-144",
+      "kategori": "AirPods & Audio",
+      "model": "AirPods Gen 4",
+      "varian": "Normal",
+      "warna": "",
+      "garansi": "",
+      "harga": 2150000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-145",
+      "kategori": "AirPods & Audio",
+      "model": "AirPods Gen 4",
+      "varian": "With ANC",
+      "warna": "",
+      "garansi": "",
+      "harga": 3000000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-146",
+      "kategori": "AirPods & Audio",
+      "model": "AirPods Gen 5",
+      "varian": "Standar Case",
+      "warna": "",
+      "garansi": "Resmi Apple (iBox) 1 Tahun",
+      "harga": 2750000,
+      "keterangan": "New Arrival"
+    },
+    {
+      "id": "sku-147",
+      "kategori": "AirPods & Audio",
+      "model": "AirPods Gen 5",
+      "varian": "Wireless Charging",
+      "warna": "",
+      "garansi": "Resmi Apple (iBox) 1 Tahun",
+      "harga": 3060000,
+      "keterangan": "New Arrival"
+    },
+    {
+      "id": "sku-148",
+      "kategori": "AirPods & Audio",
+      "model": "AirPods Pro 2",
+      "varian": "Type C",
+      "warna": "",
+      "garansi": "",
+      "harga": 3500000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-149",
+      "kategori": "AirPods & Audio",
+      "model": "AirPods Pro 3",
+      "varian": "",
+      "warna": "",
+      "garansi": "Internasional Apple 1 Tahun",
+      "harga": 3700000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-150",
+      "kategori": "AirPods & Audio",
+      "model": "AirPods Pro 3",
+      "varian": "",
+      "warna": "",
+      "garansi": "Resmi Apple 1 Tahun",
+      "harga": 4150000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-151",
+      "kategori": "AirPods & Audio",
+      "model": "EarPods Apple",
+      "varian": "USB-C (Original)",
+      "warna": "",
+      "garansi": "Resmi Apple",
+      "harga": 600000,
+      "keterangan": "100% Original"
+    },
+    {
+      "id": "sku-152",
+      "kategori": "AirPods & Audio",
+      "model": "EarPods Apple",
+      "varian": "USB-C",
+      "warna": "",
+      "garansi": "Resmi Apple",
+      "harga": 500000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-153",
+      "kategori": "AirPods & Audio",
+      "model": "EarPods Apple",
+      "varian": "USB Lightning (Original)",
+      "warna": "",
+      "garansi": "Resmi Apple",
+      "harga": 450000,
+      "keterangan": "100% Original"
+    },
+    {
+      "id": "sku-154",
+      "kategori": "Aksesoris",
+      "model": "Magic Keyboard iPad Pro M1 & M2",
+      "varian": "11\"",
+      "warna": "",
+      "garansi": "",
+      "harga": 5900000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-155",
+      "kategori": "Aksesoris",
+      "model": "Magic Keyboard iPad Pro M1 & M2",
+      "varian": "13\"",
+      "warna": "",
+      "garansi": "",
+      "harga": 6700000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-156",
+      "kategori": "Aksesoris",
+      "model": "Magic Keyboard iPad Pro M4 & M5",
+      "varian": "11\"",
+      "warna": "",
+      "garansi": "",
+      "harga": 6800000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-157",
+      "kategori": "Aksesoris",
+      "model": "Magic Keyboard iPad Pro M4 & M5",
+      "varian": "13\"",
+      "warna": "",
+      "garansi": "",
+      "harga": 7500000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-158",
+      "kategori": "Aksesoris",
+      "model": "Apple Pencil Pro",
+      "varian": "",
+      "warna": "",
+      "garansi": "Internasional Apple 1 Tahun",
+      "harga": 2200000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-159",
+      "kategori": "Aksesoris",
+      "model": "Apple Pencil Gen 2",
+      "varian": "",
+      "warna": "",
+      "garansi": "Resmi Apple 1 Tahun",
+      "harga": 2400000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-160",
+      "kategori": "Aksesoris",
+      "model": "Apple Pencil Pro",
+      "varian": "",
+      "warna": "",
+      "garansi": "Resmi Apple 1 Tahun",
+      "harga": 2500000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-161",
+      "kategori": "Aksesoris",
+      "model": "Apple Pencil USB-C",
+      "varian": "",
+      "warna": "",
+      "garansi": "Resmi Apple 1 Tahun",
+      "harga": 1650000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-162",
+      "kategori": "Aksesoris",
+      "model": "Apple AirTag",
+      "varian": "",
+      "warna": "",
+      "garansi": "Resmi Apple",
+      "harga": 700000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-163",
+      "kategori": "Aksesoris",
+      "model": "Techwoven Case MagSafe",
+      "varian": "iPhone 18 Pro / 18 Pro Max",
+      "warna": "",
+      "garansi": "",
+      "harga": 1850000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-164",
+      "kategori": "Samsung",
+      "model": "Samsung A08",
+      "varian": "4/64 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 2800000,
+      "keterangan": "New; Free 25W PD Adapter"
+    },
+    {
+      "id": "sku-165",
+      "kategori": "Samsung",
+      "model": "Samsung A08",
+      "varian": "4/128 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 3450000,
+      "keterangan": "New; Free 25W PD Adapter"
+    },
+    {
+      "id": "sku-166",
+      "kategori": "Samsung",
+      "model": "Samsung A57 5G",
+      "varian": "8/128 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 7100000,
+      "keterangan": "Free Batok Charger (25W PD Adapter)"
+    },
+    {
+      "id": "sku-167",
+      "kategori": "Samsung",
+      "model": "Samsung A57 5G",
+      "varian": "8/256 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 8600000,
+      "keterangan": "Free Batok Charger (25W PD Adapter)"
+    },
+    {
+      "id": "sku-168",
+      "kategori": "Samsung",
+      "model": "Samsung A57 5G",
+      "varian": "12/256 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 9700000,
+      "keterangan": "Free Batok Charger (25W PD Adapter)"
+    },
+    {
+      "id": "sku-169",
+      "kategori": "Samsung",
+      "model": "Samsung A37 5G",
+      "varian": "8/128 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 6250000,
+      "keterangan": "Free Batok Charger (25W PD Adapter)"
+    },
+    {
+      "id": "sku-170",
+      "kategori": "Samsung",
+      "model": "Samsung A37 5G",
+      "varian": "8/256 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 8350000,
+      "keterangan": "Free Batok Charger (25W PD Adapter)"
+    },
+    {
+      "id": "sku-171",
+      "kategori": "Samsung",
+      "model": "Samsung A27 5G",
+      "varian": "6/128 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 5600000,
+      "keterangan": "Free Adapter 25W PD"
+    },
+    {
+      "id": "sku-172",
+      "kategori": "Samsung",
+      "model": "Samsung A27 5G",
+      "varian": "8/256 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 6800000,
+      "keterangan": "Free Adapter 25W PD"
+    },
+    {
+      "id": "sku-173",
+      "kategori": "Samsung",
+      "model": "Samsung A17 5G",
+      "varian": "8/256 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 4950000,
+      "keterangan": "Tanpa Free Adapter"
+    },
+    {
+      "id": "sku-174",
+      "kategori": "Samsung",
+      "model": "Samsung A17 (4G)",
+      "varian": "4/128 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 4000000,
+      "keterangan": "Tanpa Free Adapter"
+    },
+    {
+      "id": "sku-175",
+      "kategori": "Samsung",
+      "model": "Samsung A17 (4G)",
+      "varian": "8/128 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 4450000,
+      "keterangan": "Free Adapter"
+    },
+    {
+      "id": "sku-176",
+      "kategori": "Samsung",
+      "model": "Samsung A17 (4G)",
+      "varian": "8/256 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 4850000,
+      "keterangan": "Free Adapter"
+    },
+    {
+      "id": "sku-177",
+      "kategori": "Samsung",
+      "model": "Samsung S24 Ultra",
+      "varian": "12/256 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 15800000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-178",
+      "kategori": "Samsung",
+      "model": "Samsung S25 FE",
+      "varian": "8/256 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 9500000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-179",
+      "kategori": "Samsung",
+      "model": "Samsung S25 FE",
+      "varian": "8/512 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 11350000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-180",
+      "kategori": "Samsung",
+      "model": "Samsung S25 Ultra",
+      "varian": "12/256 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 18200000,
+      "keterangan": "Free Adapter 25W PD"
+    },
+    {
+      "id": "sku-181",
+      "kategori": "Samsung",
+      "model": "Samsung S25 Ultra",
+      "varian": "12/512 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 20000000,
+      "keterangan": "Free Adapter 25W PD"
+    },
+    {
+      "id": "sku-182",
+      "kategori": "Samsung",
+      "model": "Samsung S25 Ultra",
+      "varian": "12/1 TB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 24000000,
+      "keterangan": "Free Adapter 25W PD"
+    },
+    {
+      "id": "sku-183",
+      "kategori": "Samsung",
+      "model": "Samsung S26 FE",
+      "varian": "8/128 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 9500000,
+      "keterangan": "New"
+    },
+    {
+      "id": "sku-184",
+      "kategori": "Samsung",
+      "model": "Samsung S26 FE",
+      "varian": "8/256 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 10800000,
+      "keterangan": "New"
+    },
+    {
+      "id": "sku-185",
+      "kategori": "Samsung",
+      "model": "Samsung S26 FE",
+      "varian": "8/512 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 15000000,
+      "keterangan": "New"
+    },
+    {
+      "id": "sku-186",
+      "kategori": "Samsung",
+      "model": "Samsung A08 (Spesial Package)",
+      "varian": "4/128 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 3750000,
+      "keterangan": "Harga normal Rp 3.900.000; Limited Edition (Free Case, Adapter 25W, Headset Kabel, Cable)"
+    },
+    {
+      "id": "sku-187",
+      "kategori": "Samsung",
+      "model": "Samsung A07",
+      "varian": "4/128 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 2600000,
+      "keterangan": "Harga normal Rp 3.150.000; Free Adapter 25W PD"
+    },
+    {
+      "id": "sku-188",
+      "kategori": "Samsung",
+      "model": "Samsung A18 (Spesial Package)",
+      "varian": "4/128 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 4450000,
+      "keterangan": "Harga normal Rp 4.600.000; Limited Edition (Free Case, Adapter 25W, Headset Kabel, Cable, Bonus AXIS 300GB 12 Bln)"
+    },
+    {
+      "id": "sku-189",
+      "kategori": "Samsung",
+      "model": "Samsung A18 (Spesial Package)",
+      "varian": "8/128 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 5150000,
+      "keterangan": "Harga normal Rp 5.600.000; Limited Edition (Free Case, Adapter 25W, Headset Kabel, Cable, Bonus AXIS 300GB 12 Bln)"
+    },
+    {
+      "id": "sku-190",
+      "kategori": "Samsung",
+      "model": "Samsung A18",
+      "varian": "4/128 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 4300000,
+      "keterangan": "Harga normal Rp 4.600.000; Free Adapter 25W PD"
+    },
+    {
+      "id": "sku-191",
+      "kategori": "Samsung",
+      "model": "Samsung A18",
+      "varian": "8/128 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 5000000,
+      "keterangan": "Harga normal Rp 5.300.000; Free Adapter 25W PD"
+    },
+    {
+      "id": "sku-192",
+      "kategori": "Samsung",
+      "model": "Samsung S26",
+      "varian": "12/256 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 15000000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-193",
+      "kategori": "Samsung",
+      "model": "Samsung S26",
+      "varian": "12/512 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 17000000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-194",
+      "kategori": "Samsung",
+      "model": "Samsung S26 Plus",
+      "varian": "12/512 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 19500000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-195",
+      "kategori": "Samsung",
+      "model": "Samsung S26 Ultra",
+      "varian": "12/256 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 21500000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-196",
+      "kategori": "Samsung",
+      "model": "Samsung S26 Ultra",
+      "varian": "12/512 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 22900000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-197",
+      "kategori": "Samsung",
+      "model": "Samsung S26 Ultra",
+      "varian": "16/1 TB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 25800000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-198",
+      "kategori": "Samsung",
+      "model": "Samsung Z Fold 7",
+      "varian": "12/256 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 23500000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-199",
+      "kategori": "Samsung",
+      "model": "Samsung Z Fold 7",
+      "varian": "12/512 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 25800000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-200",
+      "kategori": "Samsung",
+      "model": "Samsung Z Fold 7",
+      "varian": "12/1 TB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 29000000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-201",
+      "kategori": "Samsung",
+      "model": "Samsung Z Flip 7",
+      "varian": "12/512 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 18700000,
+      "keterangan": "Free Adapter 25W PD"
+    },
+    {
+      "id": "sku-202",
+      "kategori": "Samsung",
+      "model": "Samsung Z Fold 8 Wide",
+      "varian": "12/256 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 25000000,
+      "keterangan": "New"
+    },
+    {
+      "id": "sku-203",
+      "kategori": "Samsung",
+      "model": "Samsung Z Fold 8 Wide",
+      "varian": "12/512 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 27750000,
+      "keterangan": "New"
+    },
+    {
+      "id": "sku-204",
+      "kategori": "Samsung",
+      "model": "Samsung Z Fold 8 Wide",
+      "varian": "16/1 TB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 35250000,
+      "keterangan": "New"
+    },
+    {
+      "id": "sku-205",
+      "kategori": "Samsung",
+      "model": "Samsung Z Fold 8 Ultra",
+      "varian": "12/256 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 28500000,
+      "keterangan": "New"
+    },
+    {
+      "id": "sku-206",
+      "kategori": "Samsung",
+      "model": "Samsung Z Fold 8 Ultra",
+      "varian": "12/512 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 31750000,
+      "keterangan": "New"
+    },
+    {
+      "id": "sku-207",
+      "kategori": "Samsung",
+      "model": "Samsung Z Fold 8 Ultra",
+      "varian": "16/1 TB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 38500000,
+      "keterangan": "New"
+    },
+    {
+      "id": "sku-208",
+      "kategori": "Samsung",
+      "model": "Samsung Tab A8",
+      "varian": "4/128 GB (WiFi + Cell)",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 4250000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-209",
+      "kategori": "Samsung",
+      "model": "Samsung Z Flip 8",
+      "varian": "12/256 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 17500000,
+      "keterangan": "New"
+    },
+    {
+      "id": "sku-210",
+      "kategori": "Samsung",
+      "model": "Samsung Z Flip 8",
+      "varian": "12/512 GB",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 20500000,
+      "keterangan": "New"
+    },
+    {
+      "id": "sku-211",
+      "kategori": "Samsung",
+      "model": "Samsung Tab A11",
+      "varian": "4/64 GB (WiFi)",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 2700000,
+      "keterangan": "Gratis Adapter 25W PD"
+    },
+    {
+      "id": "sku-212",
+      "kategori": "Samsung",
+      "model": "Samsung Tab A11",
+      "varian": "4/64 GB (WiFi + Cell)",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 3500000,
+      "keterangan": "Gratis Adapter 25W PD"
+    },
+    {
+      "id": "sku-213",
+      "kategori": "Samsung",
+      "model": "Samsung Tab A11 Plus",
+      "varian": "6/128 GB (WiFi)",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 4500000,
+      "keterangan": "Gratis Adapter 25W PD"
+    },
+    {
+      "id": "sku-214",
+      "kategori": "Samsung",
+      "model": "Samsung Tab A11 Plus",
+      "varian": "6/128 GB (WiFi + Cell)",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 5850000,
+      "keterangan": "Gratis Adapter 25W PD"
+    },
+    {
+      "id": "sku-215",
+      "kategori": "Samsung",
+      "model": "Samsung Tab S9",
+      "varian": "8/128 GB (WiFi + Cell)",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 13800000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-216",
+      "kategori": "Samsung",
+      "model": "Samsung Tab S11 Ultra",
+      "varian": "12/256 GB (WiFi + Cell)",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 25750000,
+      "keterangan": "Free Keyboard Cover, Free Adapter 25W PD"
+    },
+    {
+      "id": "sku-217",
+      "kategori": "Samsung",
+      "model": "Samsung Tab S11",
+      "varian": "12/256 GB (WiFi)",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 19750000,
+      "keterangan": "With Keyboard, Free Adapter 25W PD"
+    },
+    {
+      "id": "sku-218",
+      "kategori": "Samsung",
+      "model": "Samsung Tab S11",
+      "varian": "12/256 GB (WiFi + Cell)",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 20700000,
+      "keterangan": "With Keyboard, Free Adapter 25W PD"
+    },
+    {
+      "id": "sku-219",
+      "kategori": "Samsung",
+      "model": "Samsung Tab S12 Ultra",
+      "varian": "12/256 GB (WiFi)",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 25000000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-220",
+      "kategori": "Samsung",
+      "model": "Samsung Tab S12 Ultra",
+      "varian": "12/256 GB (WiFi + Cell)",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 27000000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-221",
+      "kategori": "Samsung",
+      "model": "Samsung Tab S12 Plus",
+      "varian": "12/256 GB (WiFi)",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 21150000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-222",
+      "kategori": "Samsung",
+      "model": "Samsung Tab S12 Plus",
+      "varian": "12/256 GB (WiFi + Cell)",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 22550000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-223",
+      "kategori": "Samsung",
+      "model": "Samsung Tab S10 FE",
+      "varian": "8/128 GB (WiFi Only)",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 9900000,
+      "keterangan": "Free Adapter 25W PD"
+    },
+    {
+      "id": "sku-224",
+      "kategori": "Samsung",
+      "model": "Samsung Tab S10 FE",
+      "varian": "8/128 GB (WiFi + Cell)",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 11150000,
+      "keterangan": "Free Adapter 25W PD"
+    },
+    {
+      "id": "sku-225",
+      "kategori": "Samsung",
+      "model": "Samsung Tab S10 FE Plus",
+      "varian": "12/256 GB (WiFi Only)",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 14000000,
+      "keterangan": "Free Adapter 25W PD"
+    },
+    {
+      "id": "sku-226",
+      "kategori": "Samsung",
+      "model": "Samsung Tab S10 FE Plus",
+      "varian": "12/256 GB (WiFi + Cell)",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 16500000,
+      "keterangan": "Free Adapter 25W PD"
+    },
+    {
+      "id": "sku-227",
+      "kategori": "Samsung",
+      "model": "Samsung Tab S10 Lite",
+      "varian": "6/128 GB (WiFi Only)",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 6500000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-228",
+      "kategori": "Samsung",
+      "model": "Samsung Tab S10 Lite",
+      "varian": "6/128 GB (WiFi + Cell)",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 8000000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-229",
+      "kategori": "Samsung",
+      "model": "Samsung Tab S10 Ultra",
+      "varian": "12/256 GB (WiFi)",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 20050000,
+      "keterangan": "Harga normal Rp 21.000.000; Free Keyboard senilai 4.999K & Adapter 25W PD"
+    },
+    {
+      "id": "sku-230",
+      "kategori": "Samsung",
+      "model": "Samsung Tab S10 Ultra",
+      "varian": "12/256 GB (WiFi + Cell)",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 21900000,
+      "keterangan": "Harga normal Rp 23.000.000; Free Keyboard senilai 4.999K & Adapter 25W PD"
+    },
+    {
+      "id": "sku-231",
+      "kategori": "Samsung",
+      "model": "Samsung Tab S10 Plus",
+      "varian": "12/256 GB (WiFi)",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 17250000,
+      "keterangan": "Include Keyboard 3.999K; Free Adapter 25W PD"
+    },
+    {
+      "id": "sku-232",
+      "kategori": "Samsung",
+      "model": "Samsung Tab S10 Plus",
+      "varian": "12/256 GB (WiFi + Cell)",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 19100000,
+      "keterangan": "Include Keyboard 3.999K; Free Adapter 25W PD"
+    },
+    {
+      "id": "sku-233",
+      "kategori": "Samsung",
+      "model": "Samsung Tab S10 Plus",
+      "varian": "12/256 GB (WiFi + Cell)",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 16800000,
+      "keterangan": "Tanpa Keyboard; Free Adapter 25W PD"
+    },
+    {
+      "id": "sku-234",
+      "kategori": "Samsung",
+      "model": "Samsung Tab S8 Ultra",
+      "varian": "256 GB (WiFi + Cell)",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 11500000,
+      "keterangan": "Tertulis Samsung S8 Ultra; Free Adapter 25W PD"
+    },
+    {
+      "id": "sku-235",
+      "kategori": "Samsung",
+      "model": "Samsung Tab S8 Plus",
+      "varian": "256 GB (WiFi + Cell)",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 9850000,
+      "keterangan": "Tertulis Samsung S8 Plus; Free Adapter 25W PD"
+    },
+    {
+      "id": "sku-236",
+      "kategori": "Aksesoris",
+      "model": "Wireless Keyboard Galaxy Tab A9 Plus",
+      "varian": "",
+      "warna": "",
+      "garansi": "",
+      "harga": 800000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-237",
+      "kategori": "Samsung",
+      "model": "Samsung Watch 8 Classic",
+      "varian": "46 mm",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 6000000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-238",
+      "kategori": "Samsung",
+      "model": "Samsung Watch 8",
+      "varian": "40 mm",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 4250000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-239",
+      "kategori": "Samsung",
+      "model": "Samsung Watch 8",
+      "varian": "44 mm",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 4750000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-240",
+      "kategori": "Samsung",
+      "model": "Samsung Watch 6 Classic",
+      "varian": "43 mm",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 3250000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-241",
+      "kategori": "Samsung",
+      "model": "Samsung Watch 7",
+      "varian": "40 mm",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 3500000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-242",
+      "kategori": "Samsung",
+      "model": "Samsung Watch 9",
+      "varian": "40 mm",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 6000000,
+      "keterangan": "New"
+    },
+    {
+      "id": "sku-243",
+      "kategori": "Samsung",
+      "model": "Samsung Watch 9",
+      "varian": "44 mm",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 6500000,
+      "keterangan": "New"
+    },
+    {
+      "id": "sku-244",
+      "kategori": "Samsung",
+      "model": "Samsung Watch Ultra",
+      "varian": "47 mm",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 7500000,
+      "keterangan": "Logo Garansi TAM"
+    },
+    {
+      "id": "sku-245",
+      "kategori": "Samsung",
+      "model": "Galaxy Buds 3",
+      "varian": "",
+      "warna": "",
+      "garansi": "",
+      "harga": 2299000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-246",
+      "kategori": "Samsung",
+      "model": "Galaxy Buds 3 Pro",
+      "varian": "",
+      "warna": "",
+      "garansi": "",
+      "harga": 3299000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-247",
+      "kategori": "Samsung",
+      "model": "Galaxy Buds 3 FE",
+      "varian": "",
+      "warna": "",
+      "garansi": "",
+      "harga": 1599000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-248",
+      "kategori": "Samsung",
+      "model": "Galaxy Fit 3",
+      "varian": "",
+      "warna": "",
+      "garansi": "",
+      "harga": 899000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-249",
+      "kategori": "Samsung",
+      "model": "Galaxy Buds Core",
+      "varian": "",
+      "warna": "",
+      "garansi": "",
+      "harga": 799000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-250",
+      "kategori": "Samsung",
+      "model": "Samsung Watch Ultra 2",
+      "varian": "47 mm",
+      "warna": "",
+      "garansi": "Resmi Samsung (SEIN) 1 Tahun",
+      "harga": 7800000,
+      "keterangan": "New Arrival"
+    },
+    {
+      "id": "sku-251",
+      "kategori": "Aksesoris",
+      "model": "Adapter Samsung 25W",
+      "varian": "",
+      "warna": "",
+      "garansi": "",
+      "harga": 350000,
+      "keterangan": "Logo Garansi TAM"
+    },
+    {
+      "id": "sku-252",
+      "kategori": "Aksesoris",
+      "model": "Adapter Samsung 45W",
+      "varian": "With Cable",
+      "warna": "",
+      "garansi": "",
+      "harga": 580000,
+      "keterangan": "Logo Garansi TAM"
+    },
+    {
+      "id": "sku-253",
+      "kategori": "Aksesoris",
+      "model": "Adapter Samsung 50W",
+      "varian": "With Cable",
+      "warna": "",
+      "garansi": "",
+      "harga": 700000,
+      "keterangan": "Logo Garansi TAM"
+    },
+    {
+      "id": "sku-254",
+      "kategori": "Aksesoris",
+      "model": "Powerbank Samsung",
+      "varian": "10.000 mAh",
+      "warna": "",
+      "garansi": "",
+      "harga": 550000,
+      "keterangan": "Logo Garansi TAM"
+    },
+    {
+      "id": "sku-255",
+      "kategori": "Aksesoris",
+      "model": "Cover Galaxy Tab S10+",
+      "varian": "",
+      "warna": "",
+      "garansi": "",
+      "harga": 3550000,
+      "keterangan": "Logo Garansi TAM"
+    },
+    {
+      "id": "sku-256",
+      "kategori": "Aksesoris",
+      "model": "Keyboard Galaxy Tab S9 Ultra",
+      "varian": "",
+      "warna": "",
+      "garansi": "",
+      "harga": 3450000,
+      "keterangan": "Logo Garansi TAM"
+    },
+    {
+      "id": "sku-257",
+      "kategori": "Aksesoris",
+      "model": "Keyboard Galaxy Tab S9",
+      "varian": "",
+      "warna": "",
+      "garansi": "",
+      "harga": 2000000,
+      "keterangan": "Logo Garansi TAM"
+    },
+    {
+      "id": "sku-258",
+      "kategori": "Aksesoris",
+      "model": "Keyboard Galaxy Tab S8 Slim",
+      "varian": "",
+      "warna": "",
+      "garansi": "",
+      "harga": 1850000,
+      "keterangan": "Logo Garansi TAM"
+    },
+    {
+      "id": "sku-259",
+      "kategori": "Aksesoris",
+      "model": "Cover Galaxy Tab A11",
+      "varian": "",
+      "warna": "",
+      "garansi": "",
+      "harga": 650000,
+      "keterangan": "Logo Garansi TAM"
+    },
+    {
+      "id": "sku-260",
+      "kategori": "OPPO",
+      "model": "OPPO Pad SE Matte Display Edition",
+      "varian": "4/128 GB",
+      "warna": "",
+      "garansi": "Resmi OPPO 1 Tahun",
+      "harga": 2999000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-261",
+      "kategori": "OPPO",
+      "model": "OPPO Reno 10 5G",
+      "varian": "8/256 GB",
+      "warna": "",
+      "garansi": "Resmi OPPO 1 Tahun",
+      "harga": 5650000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-262",
+      "kategori": "OPPO",
+      "model": "OPPO A98 5G",
+      "varian": "8/256 GB",
+      "warna": "",
+      "garansi": "Resmi OPPO 1 Tahun",
+      "harga": 4500000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-263",
+      "kategori": "Tecno",
+      "model": "Tecno Camon 50 Pro 5G",
+      "varian": "8/256 GB",
+      "warna": "",
+      "garansi": "Resmi Tecno 1 Tahun",
+      "harga": 6000000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-264",
+      "kategori": "Tecno",
+      "model": "Tecno Camon 50 Pro 5G",
+      "varian": "12/256 GB",
+      "warna": "",
+      "garansi": "Resmi Tecno 1 Tahun",
+      "harga": 6600000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-265",
+      "kategori": "Tecno",
+      "model": "Tecno Camon 50 Pro 5G",
+      "varian": "12/512 GB",
+      "warna": "",
+      "garansi": "Resmi Tecno 1 Tahun",
+      "harga": 7500000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-266",
+      "kategori": "Tecno",
+      "model": "Tecno Camon 50",
+      "varian": "8/128 GB",
+      "warna": "",
+      "garansi": "Resmi Tecno 1 Tahun",
+      "harga": 4000000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-267",
+      "kategori": "Tecno",
+      "model": "Tecno Camon 50",
+      "varian": "8/256 GB",
+      "warna": "",
+      "garansi": "Resmi Tecno 1 Tahun",
+      "harga": 4600000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-268",
+      "kategori": "Tecno",
+      "model": "Tecno Camon 50",
+      "varian": "12/256 GB",
+      "warna": "",
+      "garansi": "Resmi Tecno 1 Tahun",
+      "harga": 4800000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-269",
+      "kategori": "Tecno",
+      "model": "Tecno Spark 50",
+      "varian": "4/128 GB",
+      "warna": "",
+      "garansi": "Resmi Tecno 1 Tahun",
+      "harga": 2600000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-270",
+      "kategori": "Tecno",
+      "model": "Tecno Spark 50",
+      "varian": "6/128 GB",
+      "warna": "",
+      "garansi": "Resmi Tecno 1 Tahun",
+      "harga": 3000000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-271",
+      "kategori": "Tecno",
+      "model": "Tecno Spark 50",
+      "varian": "8/128 GB",
+      "warna": "",
+      "garansi": "Resmi Tecno 1 Tahun",
+      "harga": 3400000,
+      "keterangan": ""
+    },
+    {
+      "id": "sku-272",
+      "kategori": "Tecno",
+      "model": "Tecno Megapad 2 4G",
+      "varian": "6/128 GB",
+      "warna": "",
+      "garansi": "Resmi Tecno 1 Tahun",
+      "harga": 4399000,
+      "keterangan": "Gratis Wireless Keyboard & Case"
+    },
+    {
+      "id": "sku-273",
+      "kategori": "Tecno",
+      "model": "Tecno Megapad 2 4G",
+      "varian": "8/256 GB",
+      "warna": "",
+      "garansi": "Resmi Tecno 1 Tahun",
+      "harga": 4999000,
+      "keterangan": "Gratis Wireless Keyboard & Case"
+    },
+    {
+      "id": "sku-274",
+      "kategori": "Tecno",
+      "model": "Tecno Spark Go 3",
+      "varian": "3/64 GB",
+      "warna": "-",
+      "garansi": "Garansi Tecno Resmi 1 Tahun",
+      "harga": 2100000,
+      "keterangan": "Ready New Stok"
+    },
+    {
+      "id": "sku-275",
+      "kategori": "Tecno",
+      "model": "Tecno Spark Go 3",
+      "varian": "4/128 GB",
+      "warna": "-",
+      "garansi": "Garansi Tecno Resmi 1 Tahun",
+      "harga": 2400000,
+      "keterangan": "Ready New Stok"
+    },
+    {
+      "id": "sku-276",
+      "kategori": "Tecno",
+      "model": "Tecno Megapad SE 2 4G",
+      "varian": "4/128 GB",
+      "warna": "-",
+      "garansi": "Garansi Tecno Resmi 1 Tahun",
+      "harga": 3400000,
+      "keterangan": "Gratis Wireless Keyboard & Case"
+    },
+    {
+      "id": "sku-277",
+      "kategori": "Tecno",
+      "model": "Tecno Pova 7 5G",
+      "varian": "8/128 GB",
+      "warna": "-",
+      "garansi": "Garansi Tecno Resmi 1 Tahun",
+      "harga": 3500000,
+      "keterangan": "Ready New Stok"
+    },
+    {
+      "id": "sku-278",
+      "kategori": "Tecno",
+      "model": "Tecno Pova 7 5G",
+      "varian": "8/256 GB",
+      "warna": "-",
+      "garansi": "Garansi Tecno Resmi 1 Tahun",
+      "harga": 4200000,
+      "keterangan": "Ready New Stok"
+    },
+    {
+      "id": "sku-279",
+      "kategori": "Tecno",
+      "model": "Tecno Pova 7",
+      "varian": "8/128 GB",
+      "warna": "-",
+      "garansi": "Garansi Tecno Resmi 1 Tahun",
+      "harga": 3200000,
+      "keterangan": "Ready New Stok"
+    },
+    {
+      "id": "sku-280",
+      "kategori": "Tecno",
+      "model": "Tecno Pova 7",
+      "varian": "8/256 GB",
+      "warna": "-",
+      "garansi": "Garansi Tecno Resmi 1 Tahun",
+      "harga": 3400000,
+      "keterangan": "Ready New Stok"
+    },
+    {
+      "id": "sku-281",
+      "kategori": "Itel",
+      "model": "Itel VistaTab 11",
+      "varian": "4/128 GB (WiFi + Cell, 10,1\")",
+      "warna": "-",
+      "garansi": "Garansi Itel Resmi 1 Tahun",
+      "harga": 2500000,
+      "keterangan": "Include Keyboard & Smart Pen"
+    },
+    {
+      "id": "sku-282",
+      "kategori": "Itel",
+      "model": "Itel VistaTab 30GT",
+      "varian": "4/128 GB (WiFi Only, 11\")",
+      "warna": "-",
+      "garansi": "Garansi Itel Resmi 1 Tahun",
+      "harga": 2600000,
+      "keterangan": "Ready New Stok"
+    },
+    {
+      "id": "sku-283",
+      "kategori": "Itel",
+      "model": "Itel VistaTab 30GT",
+      "varian": "6/128 GB (WiFi Only, 11\")",
+      "warna": "-",
+      "garansi": "Garansi Itel Resmi 1 Tahun",
+      "harga": 2800000,
+      "keterangan": "Ready New Stok"
+    },
+    {
+      "id": "sku-284",
+      "kategori": "Itel",
+      "model": "Itel VistaTab 30GT",
+      "varian": "8/128 GB (WiFi Only, 11\")",
+      "warna": "-",
+      "garansi": "Garansi Itel Resmi 1 Tahun",
+      "harga": 3100000,
+      "keterangan": "Ready New Stok"
+    },
+    {
+      "id": "sku-285",
+      "kategori": "Itel",
+      "model": "Itel VistaTab 30S",
+      "varian": "4/128 GB (WiFi Only, 11\")",
+      "warna": "-",
+      "garansi": "Garansi Itel Resmi 1 Tahun",
+      "harga": 2500000,
+      "keterangan": "Include Smart Keyboard"
+    },
+    {
+      "id": "sku-286",
+      "kategori": "Itel",
+      "model": "Itel VistaTab 30S",
+      "varian": "8/256 GB (WiFi Only, 11\")",
+      "warna": "-",
+      "garansi": "Garansi Itel Resmi 1 Tahun",
+      "harga": 3000000,
+      "keterangan": "Include Smart Keyboard"
+    },
+    {
+      "id": "sku-287",
+      "kategori": "Itel",
+      "model": "Itel A100C S",
+      "varian": "3/64 GB",
+      "warna": "-",
+      "garansi": "Garansi Itel Resmi 1 Tahun",
+      "harga": 1750000,
+      "keterangan": "Ready New Stok"
+    },
+    {
+      "id": "sku-288",
+      "kategori": "Itel",
+      "model": "Itel A100C S",
+      "varian": "4/64 GB",
+      "warna": "-",
+      "garansi": "Garansi Itel Resmi 1 Tahun",
+      "harga": 1850000,
+      "keterangan": "Ready New Stok"
+    },
+    {
+      "id": "sku-289",
+      "kategori": "Itel",
+      "model": "Itel A300+",
+      "varian": "6/128 GB",
+      "warna": "-",
+      "garansi": "Garansi Itel Resmi 1 Tahun",
+      "harga": 2650000,
+      "keterangan": "Ready New Stok"
+    },
+    {
+      "id": "sku-290",
+      "kategori": "Itel",
+      "model": "Itel Power 80",
+      "varian": "4/128 GB",
+      "warna": "-",
+      "garansi": "Garansi Itel Resmi 1 Tahun",
+      "harga": 2550000,
+      "keterangan": "6.78\" HD+ 120Hz, Unisoc T7250, 50MP, RAM Fusion 4+4GB, 7000mAh, 18W Fast Charging"
+    },
+    {
+      "id": "sku-291",
+      "kategori": "Itel",
+      "model": "Itel Power 80",
+      "varian": "6/128 GB",
+      "warna": "-",
+      "garansi": "Garansi Itel Resmi 1 Tahun",
+      "harga": 3000000,
+      "keterangan": "6.78\" HD+ 120Hz, Unisoc T7250, 50MP, RAM Fusion 4+4GB, 7000mAh, 18W Fast Charging"
+    },
+    {
+      "id": "sku-292",
+      "kategori": "Honor",
+      "model": "Honor Pad X8A",
+      "varian": "4/128 GB (WiFi Only)",
+      "warna": "-",
+      "garansi": "Garansi Honor Resmi 1 Tahun",
+      "harga": 2000000,
+      "keterangan": "Ready New Stok"
+    },
+    {
+      "id": "sku-293",
+      "kategori": "Advan",
+      "model": "Advan X Tab",
+      "varian": "4/64 GB (8\", WiFi + Cell)",
+      "warna": "-",
+      "garansi": "Garansi Advan Resmi 1 Tahun",
+      "harga": 1950000,
+      "keterangan": "Ready New Stok"
+    },
+    {
+      "id": "sku-294",
+      "kategori": "Advan",
+      "model": "Advan Tab A10",
+      "varian": "4/64 GB (10\", WiFi Only)",
+      "warna": "-",
+      "garansi": "Garansi Advan Resmi 1 Tahun",
+      "harga": 1850000,
+      "keterangan": "Ready New Stok"
+    },
+    {
+      "id": "sku-295",
+      "kategori": "Advan",
+      "model": "Advan VX Neo",
+      "varian": "4/128 GB (10,1\", WiFi + Cell)",
+      "warna": "-",
+      "garansi": "Garansi Advan Resmi 1 Tahun",
+      "harga": 2100000,
+      "keterangan": "Ready New Stok"
+    },
+    {
+      "id": "sku-296",
+      "kategori": "Advan",
+      "model": "Advan V8",
+      "varian": "8/128 GB (8,4\", WiFi + Cell)",
+      "warna": "-",
+      "garansi": "Garansi Advan Resmi 1 Tahun",
+      "harga": 2100000,
+      "keterangan": "Ready New Stok"
+    },
+    {
+      "id": "sku-297",
+      "kategori": "Advan",
+      "model": "Advan Tab Sketsa 3",
+      "varian": "6/128 GB (10,1\", WiFi + Cell)",
+      "warna": "-",
+      "garansi": "Garansi Advan Resmi 1 Tahun",
+      "harga": 2750000,
+      "keterangan": "Ready New Stok"
+    },
+    {
+      "id": "sku-298",
+      "kategori": "Advan",
+      "model": "Advan VX Lite",
+      "varian": "8/256 GB (10,4\", WiFi + Cell)",
+      "warna": "-",
+      "garansi": "Garansi Advan Resmi 1 Tahun",
+      "harga": 2650000,
+      "keterangan": "Ready New Stok"
+    },
+    {
+      "id": "sku-299",
+      "kategori": "Huawei",
+      "model": "Huawei Band 9",
+      "varian": "-",
+      "warna": "Black",
+      "garansi": "Garansi Huawei Resmi 1 Tahun",
+      "harga": 650000,
+      "keterangan": "Ready New Stok"
+    },
+    {
+      "id": "sku-300",
+      "kategori": "Huawei",
+      "model": "Huawei MatePad 11.5 2025",
+      "varian": "8/256 GB (11,5\", WiFi Only)",
+      "warna": "-",
+      "garansi": "Garansi Huawei Resmi 1 Tahun",
+      "harga": 8999000,
+      "keterangan": "Free Smart Keyboard"
+    },
+    {
+      "id": "sku-301",
+      "kategori": "Huawei",
+      "model": "Huawei MatePad SE 2026",
+      "varian": "4/128 GB (11\", WiFi Only)",
+      "warna": "-",
+      "garansi": "Garansi Huawei Resmi 1 Tahun",
+      "harga": 3599000,
+      "keterangan": "Ready New Stok"
+    },
+    {
+      "id": "sku-302",
+      "kategori": "Huawei",
+      "model": "Huawei MatePad SE 2026",
+      "varian": "8/128 GB (11\", WiFi Only)",
+      "warna": "-",
+      "garansi": "Garansi Huawei Resmi 1 Tahun",
+      "harga": 5499000,
+      "keterangan": "Ready New Stok"
+    },
+    {
+      "id": "sku-303",
+      "kategori": "Huawei",
+      "model": "Huawei MatePad 12 X 2026",
+      "varian": "12/256 GB (12\", WiFi Only)",
+      "warna": "-",
+      "garansi": "Garansi Huawei Resmi 1 Tahun",
+      "harga": 10999000,
+      "keterangan": "Include Smart Keyboard"
+    }
+  ]
+}
